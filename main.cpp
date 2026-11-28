@@ -89,7 +89,7 @@ public:
     }
 
 
-    // Get Count
+
     int GetCount() {
 
         int counter = 0;
@@ -103,24 +103,6 @@ public:
         return counter;
     }
 
-    // Get Data By Index (0-based)
-    int GetDataByIndex(int index) {
-
-        if(index < 0 || index >= GetCount()) {
-            cout << "INVALID INDEX" << endl;
-            return -1;
-        }
-
-        node* current = head;
-
-        for(int i = 0; i < index; i++) {
-            current = current->next;
-        }
-
-        return current->data;
-    }
-
-    // Get Node By Index
     node* GetNodeByIndex(int index) {
 
         if(index < 0 || index >= GetCount())
@@ -135,7 +117,6 @@ public:
         return current;
     }
 
-    // Display
     void display() {
 
         if(head == nullptr) {
@@ -153,7 +134,6 @@ public:
         cout << endl;
     }
 
-    // Bubble Sort
     void BubbleSort() {
 
         if(head == nullptr)
@@ -170,7 +150,6 @@ public:
         }
     }
 
-    // Selection Sort
     void SelectionSort() {
 
         for(node* i = head; i != nullptr; i = i->next) {
